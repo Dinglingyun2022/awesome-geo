@@ -1,9 +1,8 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
-  - name: Discussions
-    url: https://github.com/luka2chat/awesome-geo/discussions
-    about: Ask questions and discuss GEO topics with the community
+  - name: Contribution and correction guidelines
+    url: https://github.com/geoxuexi/awesome-geo/blob/main/CONTRIBUTING.md
+    about: Submit a tool or agency, or request a correction or appeal
   - name: GEO Research Paper
     url: https://arxiv.org/abs/2311.09735
     about: Read the original GEO research paper from Princeton University
-
