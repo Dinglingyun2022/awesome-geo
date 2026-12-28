@@ -1,6 +1,8 @@
 # Awesome GEO [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > 生成式引擎优化 (GEO) — 优化内容以提升在 AI 搜索引擎和 LLM 答案引擎（如 ChatGPT、Perplexity、Claude、Google AI Overviews）中的可见度。
+>
+> 中英双语精选清单，以研究论文、工具和公开数据为主，关注豆包、DeepSeek 等中文 AI 搜索的实测情况。
 
 <p align="center">
   <a href="README.md">English</a> | <a href="README_CN.md">中文</a>
@@ -51,6 +53,8 @@
 - [Optimizing Content for ChatGPT and AI Assistants](https://ahrefs.com/blog/ai-seo/) - Ahrefs 的 AI 内容优化策略。
 - [How to Optimize for Google AI Overviews 2026](https://becomingseo.com/insights/aeo-geo/optimize-for-google-ai-overviews/) - 2026 年 Google AI 概述优化完整指南。
 - [Why AI Assistants Pass Over HVAC Contractors](https://pickedbyagents.com/reports/why-ai-passes-hvac-contractors) - 数据研究：AI 助手在推荐本地暖通（HVAC）服务商时淘汰候选商家的理由，附覆盖 2,383 个城市推荐结果与理由的[开放数据集](https://github.com/gregm711/ai-assistant-hvac-picks)。
+- [geo-course](https://github.com/geoxuexi/geo-course) - 免费的 7 天中文 GEO 入门课，附每日动手清单和模板。
+- [GEO 中文术语词典（GEO学习网）](https://geoxuexi.net/glossary/) - 用简短释义解释 GEO 术语，并附出处。
 
 ### 视频教程
 
@@ -127,7 +131,7 @@
 | **seoClarity**                | 带有 GEO 分析模块的 AI 驱动企业内容优化平台                            | [seoclarity.net](https://www.seoclarity.net)           |
 | **Botify**                    | 具有 AI 搜索就绪度评分和爬虫优化的企业 SEO 平台                          | [botify.com](https://www.botify.com)                   |
 | **auto-geo**                  | 开源命令行工具，审计页面的 AI 引用就绪度，并测量 ChatGPT、Claude、Gemini、Perplexity 和 Grok 是否引用某个域名 | [github.com/shadowresearch/auto-geo](https://github.com/shadowresearch/auto-geo) |
-
+| **geo-tools** | 开源工具，用于检测 AI 爬虫访问权限和生成 GEO 监测问题 | [github.com/geoxuexi/geo-tools](https://github.com/geoxuexi/geo-tools) |
 
 ## AI 搜索引擎
 
@@ -479,6 +483,8 @@ AI 品牌提及是 AI 生成响应中对品牌的引用。LLM 在 **26-39%** 的
 | **ChatGPT**             | 最低                      | 最低                        | 偏向 Bing 排名体系；主要引用 Google 排名 21+ 的页面 |
 
 核心发现：Reddit、YouTube 和 Facebook 出现在 **68%+** 的 AI Mode 带额外链接的结果中。Quora 是 Google AI Overviews 中被引用最多的网站，Reddit 排第二。ChatGPT 链接中 **50%** 指向商业/服务网站。Google 域名级别的强排名与 AI 引用频率高度相关。LLM 常从同一受信域名引用不同页面。商业/交易类查询触发的响应长度是信息类查询的 **约 2 倍**。
+
+- [每周 AI 引用数据（GEO学习网）](https://geoxuexi.net/data/) - 每周公开国内 AI 搜索引用了哪些网站。
 
 ### AI 推荐流量（按平台）
 
