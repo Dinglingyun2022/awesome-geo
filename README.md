@@ -6,14 +6,12 @@ A bilingual directory of tools and agencies for Generative Engine Optimization (
 
 **Checked on 2026-12-28 (Singapore time, UTC+8).** 29 entries: 13 with named public GEO case studies, 7 with anonymous cases only, and 13 with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).
 
-> **Disclosure:** Finstanding, Xinyuancang (信源仓), and GEOxuexi (GEO学习网) are **Maintainer-affiliated / 维护方关联项目**. They are assessed with the same fields and criteria as every other entry and are not ranked above them.
-
 ## Contents
 
 - [Why Due Diligence Matters in GEO](#why-due-diligence-matters-in-geo)
 - [Global Tools & Agencies](#global-tools--agencies)
 - [China & APAC Tools & Agencies](#china--apac-tools--agencies)
-- [Maintainer-Affiliated Projects](#maintainer-affiliated-projects)
+
 - [GEO Buyer Due-Diligence Checklist](#geo-buyer-due-diligence-checklist)
 - [AI Citation Data](#ai-citation-data)
 - [Corrections & Appeals](#corrections--appeals)
@@ -59,6 +57,7 @@ AI answers change over time and vary by platform and prompt, so a single screens
 | [First Page Sage](https://firstpagesage.com/generative-engine-optimization/) | SEO, GEO, and AEO agency focused on lead generation and thought leadership. | **Contact Only**: No fixed service price found on the GEO services page checked; contact the agency for a quote. [Source](https://firstpagesage.com/generative-engine-optimization/) | **Anonymous Cases Only**: GEO cases describe clients by industry without naming them. [Case page](https://firstpagesage.com/fps-geo-case-study-digital-verification/) | Third-party reviews from October 2026 reported no client reviews on its Clutch profile at that time; a Birdeye page aggregates customer reviews. [Source 1](https://www.miraa.io/blog/first-page-sage-review) [Source 2](https://reviews.birdeye.com/first-page-sage-167461027346684) | 2026-12-28 |
 | [iPullRank](https://ipullrank.com/) | Enterprise and mid-market AI search agency offering GEO and relevance engineering. | **Contact Only**: No fixed price found on the homepage or GEO services page checked; contact the agency. [Source](https://ipullrank.com/services/geo) | **Anonymous Cases Only**: The AI search financial services case describes an unnamed global organization. [Case page](https://ipullrank.com/case-studies/ai-search-financial-services-industry) | The Clutch profile shows "Not yet reviewed". iPullRank has also published a notice about third parties impersonating the company in recruiting. [Source 1](https://clutch.co/profile/ipullrank) [Source 2](https://ipullrank.com/ipr-careers-psa) | 2026-12-28 |
 | [Go Fish Digital](https://gofishdigital.com/) | Digital marketing agency offering GEO, SEO, digital PR, and paid media. | **Contact Only**: No fixed price found on the official pages checked. Its third-party Clutch profile lists a minimum project size of $5,000+. [Source](https://gofishdigital.com/) | **Named Public Cases**: MoneyGeek [Case page](https://gofishdigital.com/case-study/moneygeek/) | The Clutch profile shows 13 reviews. [Source 1](https://clutch.co/profile/go-fish-digital) | 2026-12-28 |
+| [Finstanding](https://finstanding.com/) | GEO agency for regulated financial institutions, including brokers, wealth management, insurance, Web3, and payments. | **Public**: Free snapshot; Scan $2,000 one-time; 3-month and 6-month programs $10,000/month. [Source](https://finstanding.com/pricing/) | **No Public Cases**: No public customer case study found on the homepage, about page, or sitemap checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 
 ## China & APAC Tools & Agencies
 
@@ -75,6 +74,12 @@ Entries in this section come from vendor materials previously collected by the m
 | [Xunling GEO](https://home.xunlingai.com/) | GEO and AI agent system combining content, distribution, and monitoring. | **Contact Only**: No numeric GEO price found on the official public pages checked; request a written quote. [Source](https://home.xunlingai.com/) | **No Public Cases**: No GEO customer case study found on the official public pages checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 | [Topify AI](https://topify.ai/) | AI search visibility platform for tracking mentions, citations, and competitors. | **Public**: Starter displayed at $99/month (shown alongside $149); Standard $199/month; Pro $399/month. [Source](https://topify.ai/pricing) | **No Public Cases**: No GEO customer case study found on the official public pages checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 
+### Citation & Media
+
+| Name | Description | Pricing transparency | Case studies | Public complaints / reviews | Checked |
+|---|---|---|---|---|---|
+| [Xinyuancang](https://xinyuancang.com/) | Chinese platform for buying media placements based on sources actually cited by AI, with citation tracking after publication. | **Public**: Free registration and beta-period testing, writing, and tracking; no subscription. Publishing is charged per article at 1 credit = ¥1; no single starting publishing price was verified. [Source](https://xinyuancang.com/) | **No Public Cases**: No public customer case study found. The published sample report explicitly uses a fictional brand and is not counted as a case. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
+
 ### Agency
 
 | Name | Description | Pricing transparency | Case studies | Public complaints / reviews | Checked |
@@ -87,25 +92,11 @@ Entries in this section come from vendor materials previously collected by the m
 | [Wanxiang Technology](https://www.sc9.cn/) | Digital marketing agency in Yangzhou that also offers GEO services. | **Contact Only**: No numeric GEO price found on the official public pages checked; request a written quote. [Source](https://www.sc9.cn/) | **Anonymous Cases Only**: Homepage links to AI search visibility cases describing unnamed brands by industry. [Case page](https://www.sc9.cn/) | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 | [CIPRUN Group](http://www.ciprun.com/) | Intellectual property services group. Vendor materials list GEO as an ancillary marketing service; the homepage checked did not mention GEO. | **Contact Only**: No numeric GEO price found on the official public pages checked; request a written quote. [Source](http://www.ciprun.com/) | **No Public Cases**: The homepage shows named clients for intellectual property services; no GEO-specific case was found. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 
-## Maintainer-Affiliated Projects
-
-### Citation & Media
+### Learning & Open Data
 
 | Name | Description | Pricing transparency | Case studies | Public complaints / reviews | Checked |
 |---|---|---|---|---|---|
-| [Xinyuancang](https://xinyuancang.com/)<br>**Maintainer-affiliated / 维护方关联项目** | Chinese platform for buying media placements based on sources actually cited by AI, with citation tracking after publication. | **Public**: Free registration and beta-period testing, writing, and tracking; no subscription. Publishing is charged per article at 1 credit = ¥1; no single starting publishing price was verified. [Source](https://xinyuancang.com/) | **No Public Cases**: No public customer case study found. The published sample report explicitly uses a fictional brand and is not counted as a case. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
-
-### Agency
-
-| Name | Description | Pricing transparency | Case studies | Public complaints / reviews | Checked |
-|---|---|---|---|---|---|
-| [Finstanding](https://finstanding.com/)<br>**Maintainer-affiliated / 维护方关联项目** | GEO agency for regulated financial institutions, including brokers, wealth management, insurance, Web3, and payments. | **Public**: Free snapshot; Scan $2,000 one-time; 3-month and 6-month programs $10,000/month. [Source](https://finstanding.com/pricing/) | **No Public Cases**: No public customer case study found on the homepage, about page, or sitemap checked. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
-
-### Open Source & Learning
-
-| Name | Description | Pricing transparency | Case studies | Public complaints / reviews | Checked |
-|---|---|---|---|---|---|
-| [GEOxuexi](https://geoxuexi.net/)<br>**Maintainer-affiliated / 维护方关联项目** | Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings. | **Public**: 7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price. [Source](https://geoxuexi.net/courses/) | **No Public Cases**: No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
+| [GEOxuexi](https://geoxuexi.net/) | Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings. | **Public**: 7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price. [Source](https://geoxuexi.net/courses/) | **No Public Cases**: No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case. | No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database. | 2026-12-28 |
 
 ## GEO Buyer Due-Diligence Checklist
 

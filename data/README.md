@@ -21,7 +21,6 @@
 | complaint_check_status_en | string | Same status in English |
 | complaint_sources | string[] | Source URLs for public feedback |
 | verified_at | string | Check date, YYYY-MM-DD |
-| maintainer_affiliated | boolean | True for Finstanding, Xinyuancang, and GEOxuexi |
 | summary_en / summary_zh | string | Short descriptions |
 | live_check | object | Result of the official website availability check |
 

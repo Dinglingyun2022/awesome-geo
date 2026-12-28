@@ -8,14 +8,13 @@ CATS=[
 ("Optimization Platform","优化平台"),
 ("Citation & Media","引用与媒体投放"),
 ("Agency","服务机构"),
-("Open Source & Learning","开源与学习")]
+("Open Source & Learning","学习与开放数据")]
 CASE_ZH={"Named Public Cases":"官网实名案例","Anonymous Cases Only":"仅匿名案例","No Public Cases":"未见公开案例"}
 PRICE_ZH={"Public":"公开","Contact Only":"需询价"}
-CN={"marketingforce","360-zhijian","yiwangtui","zhaixing","julu","youzan","xijing","wanmol","wordtrace","wanxiang","ciprun","xunling","topify"}
+CN={"marketingforce","360-zhijian","yiwangtui","zhaixing","julu","youzan","xijing","wanmol","wordtrace","wanxiang","ciprun","xunling","topify","xinyuancang","geoxuexi"}
 
 def esc(s): return str(s).replace("|","\\|").replace("\n"," ")
 def group(e):
- if e["maintainer_affiliated"]: return "own"
  if e["id"] in CN: return "cn"
  return "global"
 
@@ -29,8 +28,6 @@ def table(rows,zh):
   name=e["name_zh"] if zh else e["name"]
   if e["url"]: n=f"[{name}]({e['url']})"
   else: n=name+("（未定位到官网）" if zh else " (official website not located)")
-  if e["maintainer_affiliated"]:
-   n+="<br>**维护方关联项目 / Maintainer-affiliated**" if zh else "<br>**Maintainer-affiliated / 维护方关联项目**"
   price=PRICE_ZH[e["pricing_transparent"]] if zh else e["pricing_transparent"]
   pn=e["pricing_note_zh"] if zh else e["pricing_note"]
   price=f"**{price}**：{pn}" if zh else f"**{price}**: {pn}"
@@ -103,8 +100,7 @@ def render(zh):
   w("[English](README.md) | **简体中文**\n")
   w("一份中英双语的生成式引擎优化（GEO，Generative Engine Optimization）工具与服务商清单。GEO 也常被称为 AEO（答案引擎优化）或 AI 搜索优化。\n")
   w(f"**核查日期：2026-12-28（新加坡时间，UTC+8）。** 共 {total} 个条目：{named} 个有官网实名 GEO 案例，{anon} 个仅有匿名案例，{public} 个公开定价。配套数据见 [data/geo-directory.json](data/geo-directory.json)，可用于 [GEO学习网](https://geoxuexi.net/) 的「GEO 工具与服务商真实背调目录」。\n")
-  w("> **关联披露：** Finstanding、信源仓和 GEO学习网均为 **维护方关联项目 / Maintainer-affiliated**。这三个项目使用与其他条目相同的核查字段和标准，未作优先排名。\n")
-  w("## 目录\n\n- [为什么 GEO 需要背调](#为什么-geo-需要背调)\n- [全球工具与服务商](#全球工具与服务商)\n- [中国及亚太工具与服务商](#中国及亚太工具与服务商)\n- [维护方关联项目](#维护方关联项目)\n- [GEO 选型避坑清单](#geo-选型避坑清单)\n- [AI 引用数据](#ai-引用数据)\n- [更正与申诉](#更正与申诉)\n- [免责声明](#免责声明)\n")
+  w("## 目录\n\n- [为什么 GEO 需要背调](#为什么-geo-需要背调)\n- [全球工具与服务商](#全球工具与服务商)\n- [中国及亚太工具与服务商](#中国及亚太工具与服务商)\n\n- [GEO 选型避坑清单](#geo-选型避坑清单)\n- [AI 引用数据](#ai-引用数据)\n- [更正与申诉](#更正与申诉)\n- [免责声明](#免责声明)\n")
   w("## 为什么 GEO 需要背调\n")
   w("AI 回答会随时间、平台和提问方式变化，买家很难只凭一张截图判断服务效果。本清单记录可以公开复查的事实，帮助买家在签约前提出具体问题。\n")
   w("- **定价透明度：** 「公开」表示官网公开了免费服务或具体价格；「需询价」表示所查官网页面未核实到具体 GEO 价格。部分厂商可能通过其他渠道报价。")
@@ -118,8 +114,7 @@ def render(zh):
   w("**English** | [简体中文](README.zh-CN.md)\n")
   w("A bilingual directory of tools and agencies for Generative Engine Optimization (GEO), also known as Answer Engine Optimization (AEO) or AI search optimization.\n")
   w(f"**Checked on 2026-12-28 (Singapore time, UTC+8).** {total} entries: {named} with named public GEO case studies, {anon} with anonymous cases only, and {public} with public pricing. The companion dataset is [data/geo-directory.json](data/geo-directory.json), prepared for the GEO tools and agencies directory on [GEOxuexi](https://geoxuexi.net/).\n")
-  w("> **Disclosure:** Finstanding, Xinyuancang (信源仓), and GEOxuexi (GEO学习网) are **Maintainer-affiliated / 维护方关联项目**. They are assessed with the same fields and criteria as every other entry and are not ranked above them.\n")
-  w("## Contents\n\n- [Why Due Diligence Matters in GEO](#why-due-diligence-matters-in-geo)\n- [Global Tools & Agencies](#global-tools--agencies)\n- [China & APAC Tools & Agencies](#china--apac-tools--agencies)\n- [Maintainer-Affiliated Projects](#maintainer-affiliated-projects)\n- [GEO Buyer Due-Diligence Checklist](#geo-buyer-due-diligence-checklist)\n- [AI Citation Data](#ai-citation-data)\n- [Corrections & Appeals](#corrections--appeals)\n- [Disclaimer](#disclaimer)\n")
+  w("## Contents\n\n- [Why Due Diligence Matters in GEO](#why-due-diligence-matters-in-geo)\n- [Global Tools & Agencies](#global-tools--agencies)\n- [China & APAC Tools & Agencies](#china--apac-tools--agencies)\n\n- [GEO Buyer Due-Diligence Checklist](#geo-buyer-due-diligence-checklist)\n- [AI Citation Data](#ai-citation-data)\n- [Corrections & Appeals](#corrections--appeals)\n- [Disclaimer](#disclaimer)\n")
   w("## Why Due Diligence Matters in GEO\n")
   w("AI answers change over time and vary by platform and prompt, so a single screenshot tells a buyer very little. This list records publicly checkable facts to help buyers ask specific questions before signing a contract.\n")
   w("- **Pricing transparency:** **Public** means the official website publishes a free offering or a specific price. **Contact Only** means no specific GEO price was verified on the official pages checked; a vendor may quote prices through other channels.")
@@ -131,8 +126,7 @@ def render(zh):
 
  sections=[
  ("global","Global Tools & Agencies","全球工具与服务商"),
- ("cn","China & APAC Tools & Agencies","中国及亚太工具与服务商"),
- ("own","Maintainer-Affiliated Projects","维护方关联项目")]
+ ("cn","China & APAC Tools & Agencies","中国及亚太工具与服务商")]
  for g,en,cn in sections:
   rows=[e for e in E if group(e)==g]
   w(f"## {cn if zh else en}\n")
@@ -142,7 +136,7 @@ def render(zh):
   for cat,catzh in CATS:
    sub=[e for e in rows if e["category"]==cat]
    if sub:
-    w(f"### {catzh if zh else cat}\n")
+    w(f"### {catzh if zh else ('Learning & Open Data' if cat == 'Open Source & Learning' else cat)}\n")
     w(table(sub,zh)+"\n")
 
  if zh:

@@ -57,7 +57,6 @@ We record whether a case is publicly documented; we do not treat vendor-reported
 - Record public complaints neutrally, with dates and direct source links. Do not add accusations, legal conclusions, or personal information.
 - Regenerate both README files with **python3 scripts/build_readmes.py**.
 - **scripts/build_data.py** contains the initial v1 research snapshot. Running it again overwrites **data/geo-directory.json**; for later contributions, edit the JSON directly and run only **scripts/build_readmes.py**.
-- Maintainer-affiliated projects must keep **maintainer_affiliated** set to **true** and follow the same rules.
 
 ## 5. Commercial placements / 商业展示
 

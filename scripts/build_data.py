@@ -5,7 +5,7 @@ D="2026-12-28"
 E=[]
 N="Named Public Cases"; A="Anonymous Cases Only"; Z="No Public Cases"
 
-def add(id,name,zh,url,region,cat,price,pen,pzh,psrc,case,curl,cen,czh,sen,szh,comp=None,live=None,aff=False):
+def add(id,name,zh,url,region,cat,price,pen,pzh,psrc,case,curl,cen,czh,sen,szh,comp=None,live=None):
     if comp is None:
         comp=("黑猫投诉公开检索未见明确同名记录；一般公开投诉检索亦未见明确对应记录。检索结果不代表完整投诉数据库。",
               "No clear matching record appeared in public searches of Heimao (黑猫投诉) or in general public complaint searches. Search results do not cover the full complaint database.",[])
@@ -17,7 +17,7 @@ def add(id,name,zh,url,region,cat,price,pen,pzh,psrc,case,curl,cen,czh,sen,szh,c
       pricing_transparent=price,pricing_note=pen,pricing_note_zh=pzh,pricing_url=psrc,
       case_study_status=case,case_study_url=curl,case_study_note=cen,case_study_note_zh=czh,
       complaint_check_status=D+" "+cz,complaint_check_status_en=D+" "+ce,complaint_sources=cs,
-      verified_at=D,maintainer_affiliated=aff,summary_en=sen,summary_zh=szh,
+      verified_at=D,summary_en=sen,summary_zh=szh,
       live_check=live))
 
 P="Public"; C="Contact Only"
@@ -244,27 +244,26 @@ cnadd("topify","Topify AI","Topify AI","https://topify.ai/",O,
  "Starter 页面显示每月 $99（同时标示 $149）；Standard 每月 $199；Pro 每月 $399。","https://topify.ai/pricing"))
 E[-1]["region"]="Global / APAC"
 
-# Maintainer-affiliated projects: same fields and criteria.
 add("finstanding","Finstanding","Finstanding","https://finstanding.com/","Global / APAC",AG,P,
 "Free snapshot; Scan $2,000 one-time; 3-month and 6-month programs $10,000/month.",
 "免费快照；单次 Scan $2,000；3 个月和 6 个月项目均为每月 $10,000。",
 "https://finstanding.com/pricing/",Z,None,"No public customer case study found on the homepage, about page, or sitemap checked.","所查首页、关于页面和站点地图未见公开客户案例。",
 "GEO agency for regulated financial institutions, including brokers, wealth management, insurance, Web3, and payments.",
-"面向受监管金融机构的 GEO 服务机构，服务范围包括券商、财富管理、保险、Web3 和支付。",aff=True)
+"面向受监管金融机构的 GEO 服务机构，服务范围包括券商、财富管理、保险、Web3 和支付。")
 
 add("xinyuancang","Xinyuancang","信源仓","https://xinyuancang.com/","China","Citation & Media",P,
 "Free registration and beta-period testing, writing, and tracking; no subscription. Publishing is charged per article at 1 credit = ¥1; no single starting publishing price was verified.",
 "免费注册，内测期自测、写稿和追踪免费；不收订阅费。发稿按篇扣点，1 点 = ¥1；本次未核实到统一的发稿起价。",
 "https://xinyuancang.com/",Z,None,"No public customer case study found. The published sample report explicitly uses a fictional brand and is not counted as a case.","未见公开客户案例。官网样例报告明确使用虚构品牌，不计入案例。",
 "Chinese platform for buying media placements based on sources actually cited by AI, with citation tracking after publication.",
-"依据 AI 实际引用的信源采购媒体发稿，并在发布后追踪引用的中文平台。",aff=True)
+"依据 AI 实际引用的信源采购媒体发稿，并在发布后追踪引用的中文平台。")
 
 add("geoxuexi","GEOxuexi","GEO学习网","https://geoxuexi.net/","China","Open Source & Learning",P,
 "7-day starter course and weekly AI citation rankings are free; intermediate course listed at a ¥99 presale price.",
 "7 天入门课程和每周 AI 引用榜免费；中级课程标示预售价 ¥99。",
 "https://geoxuexi.net/courses/",Z,None,"No customer case study found. The site publishes measurements of its own visibility, which are not counted as a customer case.","未见客户案例。网站公开自身可见度的测量数据，不计入客户案例。",
 "Free Chinese GEO learning hub with courses, tools, and weekly AI citation rankings.",
-"免费中文 GEO 学习网站，提供课程、工具和每周 AI 引用榜。",aff=True)
+"免费中文 GEO 学习网站，提供课程、工具和每周 AI 引用榜。")
 
 with open(os.path.join(ROOT,"data","geo-directory.json"),"w",encoding="utf-8") as f:
  json.dump(E,f,ensure_ascii=False,indent=2)
